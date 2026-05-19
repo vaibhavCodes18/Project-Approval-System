@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+
+  frontend:
+    build: ./frontend
+    ports:
+    - "5173:80"
+    container_name: project_approval_frontend
+    networks:
+    - pas-networks
+    depends_on:
+    - backend
+
+  backend:
+    build: ./backend
+    ports:
+    - "8080:8080"
+
+    container_name: project_approval_backend
+
+    environment:
+      - MONGO_URI= ${MONGO_URI}
+
+    networks:
+      - pas-networks
+
+networks:
+  pas-networks:
+    driver: bridge

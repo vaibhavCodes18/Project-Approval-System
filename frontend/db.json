@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "password": "password",
+      "name": "Alex Johnson",
+      "email": "student@demo.com",
+      "role": "STUDENT",
+      "department": "Computer Science",
+      "enrollmentNo": "CS2021001"
+    },
+    {
+      "id": "2",
+      "password": "password",
+      "name": "Dr. Sarah Williams",
+      "email": "guide@demo.com",
+      "role": "GUIDE",
+      "department": "Computer Science",
+      "specialization": "Machine Learning"
+    },
+    {
+      "id": "3",
+      "password": "password",
+      "name": "Prof. Robert Chen",
+      "email": "hod@demo.com",
+      "role": "HOD",
+      "department": "Computer Science"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "AI-Based Attendance System",
+      "description": "Automated attendance using face recognition with deep learning models.",
+      "status": "PENDING_GUIDE",
+      "createdAt": "2024-03-15",
+      "studentName": "Alex Johnson",
+      "guideName": "Dr. Sarah Williams",
+      "teamMembers": [
+        "Alex Johnson",
+        "Emily Davis",
+        "Michael Brown"
+      ],
+      "guideRemarks": "",
+      "hodRemarks": ""
+    },
+    {
+      "id": "2",
+      "title": "Smart Campus Navigation",
+      "description": "Indoor navigation system using Bluetooth beacons for campus buildings.",
+      "status": "APPROVED_BY_GUIDE",
+      "createdAt": "2024-03-10",
+      "studentName": "Jane Smith",
+      "guideName": "Dr. Sarah Williams",
+      "teamMembers": [
+        "Jane Smith",
+        "Tom Wilson"
+      ],
+      "guideRemarks": "Well-structured proposal. Approved.",
+      "hodRemarks": ""
+    },
+    {
+      "id": "3",
+      "title": "E-Waste Management Portal",
+      "description": "Platform for managing electronic waste collection and recycling in college.",
+      "status": "APPROVED",
+      "createdAt": "2024-02-20",
+      "studentName": "Chris Lee",
+      "guideName": "Dr. Sarah Williams",
+      "teamMembers": [
+        "Chris Lee",
+        "Anna Park",
+        "David Kim",
+        "Lisa Wang"
+      ],
+      "guideRemarks": "Good project with social impact.",
+      "hodRemarks": "Approved. Ensure proper documentation."
+    },
+    {
+      "id": "4",
+      "title": "Library Management System",
+      "description": "Digital library system with QR code-based book tracking.",
+      "status": "REJECTED",
+      "createdAt": "2024-03-01",
+      "studentName": "Sam Wilson",
+      "guideName": "Dr. Sarah Williams",
+      "teamMembers": [
+        "Sam Wilson",
+        "Pat Brown"
+      ],
+      "guideRemarks": "Project scope too broad. Please narrow down.",
+      "hodRemarks": ""
+    },
+    {
+      "title": "Smart hire ai",
+      "description": "dxcvhgfgvfbc",
+      "teamMembers": [
+        "dcdcd"
+      ],
+      "status": "APPROVED",
+      "createdAt": "2026-04-11",
+      "guideRemarks": "dfcdvcd",
+      "hodRemarks": "dscxc",
+      "id": "dukQxOf"
+    }
+  ]
+}

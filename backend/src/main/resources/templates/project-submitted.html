@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><!DOCTYPE html>
+        <html lang="en" xmlns:th="http://www.thymeleaf.org">
+        <head>
+        <meta charset="UTF-8">
+        <title>Project Submitted</title>
+</head>
+
+<body style="margin:0; padding:0; background-color:#f4f6f9; font-family: Arial, sans-serif;">
+
+<div style="max-width:600px; margin:40px auto; background:#ffffff; border-radius:10px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.08);">
+
+    <!-- Header -->
+    <div style="background:#2563eb; padding:20px; text-align:center;">
+        <h1 style="color:#ffffff; margin:0; font-size:24px;">
+            Project Approval System
+        </h1>
+    </div>
+
+    <!-- Body -->
+    <div style="padding:30px; color:#333333;">
+
+        <h2 style="margin-top:0;">
+            Hello <span th:text="${name}"></span>,
+        </h2>
+
+        <p style="font-size:16px; line-height:1.6;">
+            Your project has been successfully submitted for review.
+        </p>
+
+        <!-- Project Details -->
+        <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:20px; margin:25px 0;">
+
+            <p style="margin:10px 0;">
+                <strong>Project Title:</strong>
+                <span th:text="${projectTitle}"></span>
+            </p>
+
+            <p style="margin:10px 0;">
+                <strong>Status:</strong>
+                <span style="color:#2563eb; font-weight:bold;">
+                    Submitted
+                </span>
+            </p>
+
+            <p style="margin:10px 0;">
+                <strong>Guide:</strong>
+                <span th:text="${guideName}"></span>
+            </p>
+
+            <p style="margin:10px 0;">
+                <strong>Submitted On:</strong>
+                <span th:text="${submittedDate}"></span>
+            </p>
+
+        </div>
+
+        <p style="margin-top:40px;">
+            Regards,<br/>
+            <strong>Project Approval System Team</strong>
+        </p>
+
+    </div>
+
+    <!-- Footer -->
+    <div style="background:#f1f5f9; padding:15px; text-align:center; font-size:13px; color:#64748b;">
+        © 2026 Project Approval System. All rights reserved.
+    </div>
+
+</div>
+
+</body>
+</html></title>
+</head>
+<body>
+
+</body>
+</html>
